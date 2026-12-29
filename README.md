@@ -19,6 +19,7 @@ smish-ventures/
 ├── privacy.html       # Apple App Store Guideline 5.1.1, GDPR & CCPA compliant Privacy Policy
 ├── terms.html         # Terms of Service & Apple EULA
 ├── support.html       # Mandatory App Store Support URL & Help Center
+├── shes-typing/       # Privacy Policy and Terms for the She's Typing app (/shes-typing/privacy, /shes-typing/terms)
 ├── style.css          # Dark-mode design system with Outfit & Inter typography
 ├── vercel.json        # Clean URLs and route rewrites (/privacy, /terms, /support, /services)
 ├── favicon.ico        # Multi-resolution SMISH Ventures favicon
